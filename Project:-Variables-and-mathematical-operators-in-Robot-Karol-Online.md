@@ -10,4 +10,4 @@ There is a test page for the compiler that can be used to ensure that nothing br
 
 ## Mixing modes
 
-The compiler should be able to detect if advanced features are used. If advanced features are used, the editor should switch into "Profi-Modus" and disable switching to any other mode (blocks, robot karol, python). In this case the compiler only provides the bytecode and no robot karol code.
+The compiler should be able to detect if advanced features are used. If advanced features are used, the editor should switch into "Profi-Modus" and disable switching to any other mode (blocks, robot karol, python). In this case the compiler only provides the bytecode and no robot karol code. In this mode any advancdd feature can be added to the language. We can be pragmatic (e.g. integer types), but should stay compatible with it.
